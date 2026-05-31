@@ -1,0 +1,2 @@
+# Delli-assistente
+Ia offline 
