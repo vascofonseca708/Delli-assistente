@@ -1,0 +1,81 @@
+{
+  "assistant": {
+    "name": "Delli",
+    "version": "1.0.0",
+    "wake_word": "delli",
+    "language": "pt-BR",
+    "debug": true,
+    "log_level": "INFO"
+  },
+  "voice": {
+    "speech_rate": 150,
+    "volume": 1.0,
+    "voice_gender": "female",
+    "engine": "pyttsx3"
+  },
+  "recognition": {
+    "timeout": 10,
+    "phrase_time_limit": 5,
+    "language": "pt-BR",
+    "energy_threshold": 4000
+  },
+  "commands": {
+    "greeting": ["oi", "olá", "e aí"],
+    "help": ["ajuda", "o que você faz", "quais comandos"],
+    "open_python_env": [
+      "abrir ambiente",
+      "abrir ambiente de desenvolvimento",
+      "abrir meu ambiente de desenvolvimento",
+      "abrir python",
+      "abrir ide",
+      "abrir vscode"
+    ],
+    "open_folder": [
+      "abrir pasta",
+      "abrir diretório",
+      "abrir downloads",
+      "abrir documentos"
+    ],
+    "play_music": [
+      "tocar música",
+      "toca uma música",
+      "música",
+      "toca aí"
+    ],
+    "open_videos": [
+      "abrir vídeos",
+      "abrir playlist",
+      "abrir minha playlist",
+      "reproduzir vídeos"
+    ],
+    "close": [
+      "fechar",
+      "sair",
+      "desligar",
+      "até logo"
+    ]
+  },
+  "paths": {
+    "python_ide": "",
+    "music_folder": "",
+    "videos_folder": "",
+    "default_folder": ""
+  },
+  "responses": {
+    "greeting": "Oi! Sou o Delli, seu assistente pessoal. Como posso ajudá-lo?",
+    "help": "Posso abrir pastas, tocar músicas, abrir seu ambiente Python, e controlar playlists. O que você quer que eu faça?",
+    "opening_python": "Abrindo seu ambiente de desenvolvimento Python",
+    "opening_folder": "Abrindo pasta",
+    "playing_music": "Tocando uma música para você",
+    "opening_videos": "Abrindo sua playlist de vídeos",
+    "not_understood": "Desculpe, não entendi. Pode repetir?",
+    "goodbye": "Até logo! Foi um prazer ajudá-lo.",
+    "error": "Ocorreu um erro ao executar o comando."
+  },
+  "features": {
+    "voice_feedback": true,
+    "visual_feedback": true,
+    "save_logs": true,
+    "auto_activate": true
+  }
+}
